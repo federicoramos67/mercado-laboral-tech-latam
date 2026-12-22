@@ -108,4 +108,4 @@ Los parámetros se inspiraron en referencias públicas, pero los registros se ge
 
 ---
 
-> 💡 **Contexto personal**: Como profesional tech uruguayo buscando mi primera oportunidad en datos, este análisis surgió de una pregunta real: *¿en qué país y con qué skills tengo más oportunidades?* Los datos hablan por sí solos.
+**Cómo interpretar los resultados.** Para comparar oportunidades reales entre países habría que contrastar la simulación con encuestas laborales recientes y criterios de muestreo comparables.
