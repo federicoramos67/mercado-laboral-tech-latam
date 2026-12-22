@@ -1,17 +1,10 @@
-# 💼 Mercado Laboral Tech en LATAM
+![Mercado laboral tech · Simulación en América Latina](portada.png)
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2.0-150458?logo=pandas&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0.12-4C9BE8?logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7-11557C?logo=plotly&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completado-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+**¿Cómo varían los salarios por país, rol y experiencia en un escenario simulado?**
 
-> Proyecto demostrativo de análisis del mercado laboral tecnológico en seis países de América Latina, mediante un dataset sintético reproducible.
+[Ver el script](analisis.py) · [Dependencias](requirements.txt)
 
-> **Importante:** el script genera 1.200 registros sintéticos con supuestos definidos en el código. Las cifras y gráficos sirven para demostrar un flujo analítico; no son estimaciones representativas ni conclusiones basadas en microdatos reales de encuestas.
-
----
+El ejemplo genera **1.200 registros sintéticos de seis países** para practicar análisis y visualización en Python. Los resultados dependen de los supuestos del generador. No representan salarios observados ni sirven como referencia para negociar una remuneración.
 
 ## 🎯 Objetivo
 
